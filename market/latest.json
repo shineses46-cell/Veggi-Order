@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T22:17:43.774Z",
+  "collectedAt": "2026-12-01T23:17:53.752Z",
   "date": "20261202",
   "items": {
     "lettuce-green": {
@@ -458,13 +458,13 @@
           "D_MARK_R": "100.6",
           "D_MARK_P": "41,161",
           "MI_P": "      23,000",
-          "J_SAME_MARK_R": "102.5",
+          "J_SAME_MARK_R": "102.4",
           "J_SAME_P": "      48,687",
-          "J_SAME_R": "          85.1",
+          "J_SAME_R": "          85.0",
           "J_SAME_MARK_P": "40,411",
           "ROWNO": 4,
-          "FLUC": "         249",
-          "AV_P": "      41,410",
+          "FLUC": "         228",
+          "AV_P": "      41,389",
           "U_NAME": "10 kg상자"
         }
       ],
