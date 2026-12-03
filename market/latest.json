@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-03T22:18:09.505Z",
+  "collectedAt": "2026-12-03T23:18:04.960Z",
   "date": "20261204",
   "items": {
     "lettuce-green": {
@@ -157,40 +157,40 @@
           "J_SAME_R": "          88.7",
           "J_SAME_MARK_P": "11,852",
           "ROWNO": 2,
-          "FLUC": "        -244",
-          "AV_P": "       6,370",
+          "FLUC": "        -246",
+          "AV_P": "       6,368",
           "U_NAME": "10 kg상자"
         },
         {
           "MA_P": "       6,300",
           "PUM_NM": "당근 수입",
           "G_NAME": "보통",
-          "D_MARK_R": "99.2",
+          "D_MARK_R": "99.3",
           "D_MARK_P": "6,243",
           "MI_P": "       6,100",
-          "J_SAME_MARK_R": "54.2",
+          "J_SAME_MARK_R": "54.3",
           "J_SAME_P": "       6,926",
-          "J_SAME_R": "          89.4",
+          "J_SAME_R": "          89.5",
           "J_SAME_MARK_P": "11,422",
           "ROWNO": 3,
-          "FLUC": "         -50",
-          "AV_P": "       6,193",
+          "FLUC": "         -46",
+          "AV_P": "       6,197",
           "U_NAME": "10 kg상자"
         },
         {
           "MA_P": "       6,100",
           "PUM_NM": "당근 수입",
           "G_NAME": "하",
-          "D_MARK_R": "100.5",
+          "D_MARK_R": "100.6",
           "D_MARK_P": "5,875",
           "MI_P": "       5,500",
-          "J_SAME_MARK_R": "58.2",
+          "J_SAME_MARK_R": "58.3",
           "J_SAME_P": "       6,578",
           "J_SAME_R": "          89.8",
           "J_SAME_MARK_P": "10,144",
           "ROWNO": 4,
-          "FLUC": "          31",
-          "AV_P": "       5,906",
+          "FLUC": "          34",
+          "AV_P": "       5,909",
           "U_NAME": "10 kg상자"
         }
       ],
