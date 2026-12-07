@@ -29800,7 +29800,7 @@
     }
   },
   {
-    "collectedAt": "2026-12-07T22:17:29.145Z",
+    "collectedAt": "2026-12-07T23:17:30.154Z",
     "date": "20261208",
     "items": {
       "lettuce-green": {
@@ -30027,7 +30027,7 @@
             "J_SAME_P": "       3,700",
             "J_SAME_R": "         100.0",
             "J_SAME_MARK_P": null,
-            "ROWNO": 3,
+            "ROWNO": 4,
             "FLUC": "           0",
             "AV_P": "       3,700",
             "U_NAME": "6 개"
@@ -30075,7 +30075,7 @@
             "J_SAME_P": "      21,652",
             "J_SAME_R": "         117.6",
             "J_SAME_MARK_P": "18,113",
-            "ROWNO": 4,
+            "ROWNO": 3,
             "FLUC": "      -2,857",
             "AV_P": "      25,461",
             "U_NAME": "12 개"
@@ -30113,7 +30113,7 @@
             "J_SAME_P": "       9,371",
             "J_SAME_R": "          57.7",
             "J_SAME_MARK_P": "19,769",
-            "ROWNO": 2,
+            "ROWNO": 1,
             "FLUC": "      -1,859",
             "AV_P": "       5,406",
             "U_NAME": "8 kg상자"
@@ -30129,7 +30129,7 @@
             "J_SAME_P": "       7,832",
             "J_SAME_R": "          55.1",
             "J_SAME_MARK_P": "18,041",
-            "ROWNO": 4,
+            "ROWNO": 3,
             "FLUC": "      -2,047",
             "AV_P": "       4,317",
             "U_NAME": "8 kg상자"
@@ -30145,7 +30145,7 @@
             "J_SAME_P": "       6,093",
             "J_SAME_R": "          51.4",
             "J_SAME_MARK_P": "14,090",
-            "ROWNO": 6,
+            "ROWNO": 5,
             "FLUC": "      -1,872",
             "AV_P": "       3,130",
             "U_NAME": "8 kg상자"
@@ -30161,7 +30161,7 @@
             "J_SAME_P": "      16,521",
             "J_SAME_R": "          55.5",
             "J_SAME_MARK_P": null,
-            "ROWNO": 1,
+            "ROWNO": 2,
             "FLUC": "      -3,069",
             "AV_P": "       9,177",
             "U_NAME": "16 kg상자"
@@ -30177,7 +30177,7 @@
             "J_SAME_P": "      14,730",
             "J_SAME_R": "          54.2",
             "J_SAME_MARK_P": null,
-            "ROWNO": 3,
+            "ROWNO": 4,
             "FLUC": "      -3,465",
             "AV_P": "       7,988",
             "U_NAME": "16 kg상자"
@@ -30193,7 +30193,7 @@
             "J_SAME_P": "      11,676",
             "J_SAME_R": "          55.6",
             "J_SAME_MARK_P": null,
-            "ROWNO": 5,
+            "ROWNO": 6,
             "FLUC": "      -3,422",
             "AV_P": "       6,488",
             "U_NAME": "16 kg상자"
