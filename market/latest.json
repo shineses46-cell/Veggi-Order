@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-15T22:17:43.623Z",
+  "collectedAt": "2026-12-15T23:17:38.071Z",
   "date": "20261216",
   "items": {
     "lettuce-green": {
@@ -226,7 +226,7 @@
           "J_SAME_P": "       3,700",
           "J_SAME_R": "         100.0",
           "J_SAME_MARK_P": null,
-          "ROWNO": 4,
+          "ROWNO": 3,
           "FLUC": "           0",
           "AV_P": "       3,700",
           "U_NAME": "6 개"
@@ -274,7 +274,7 @@
           "J_SAME_P": "      18,919",
           "J_SAME_R": "         120.6",
           "J_SAME_MARK_P": "20,669",
-          "ROWNO": 3,
+          "ROWNO": 4,
           "FLUC": "       5,369",
           "AV_P": "      22,811",
           "U_NAME": "12 개"
@@ -312,7 +312,7 @@
           "J_SAME_P": "       8,765",
           "J_SAME_R": "         100.1",
           "J_SAME_MARK_P": "21,898",
-          "ROWNO": 2,
+          "ROWNO": 1,
           "FLUC": "         762",
           "AV_P": "       8,770",
           "U_NAME": "8 kg상자"
@@ -328,7 +328,7 @@
           "J_SAME_P": "       6,863",
           "J_SAME_R": "         113.0",
           "J_SAME_MARK_P": "19,121",
-          "ROWNO": 3,
+          "ROWNO": 4,
           "FLUC": "         201",
           "AV_P": "       7,756",
           "U_NAME": "8 kg상자"
@@ -344,7 +344,7 @@
           "J_SAME_P": "       4,571",
           "J_SAME_R": "         137.1",
           "J_SAME_MARK_P": "14,904",
-          "ROWNO": 5,
+          "ROWNO": 6,
           "FLUC": "         232",
           "AV_P": "       6,269",
           "U_NAME": "8 kg상자"
@@ -360,7 +360,7 @@
           "J_SAME_P": "      13,465",
           "J_SAME_R": "          99.2",
           "J_SAME_MARK_P": "24,857",
-          "ROWNO": 1,
+          "ROWNO": 2,
           "FLUC": "         583",
           "AV_P": "      13,355",
           "U_NAME": "16 kg상자"
@@ -376,7 +376,7 @@
           "J_SAME_P": "      12,907",
           "J_SAME_R": "         100.7",
           "J_SAME_MARK_P": "24,155",
-          "ROWNO": 4,
+          "ROWNO": 3,
           "FLUC": "         851",
           "AV_P": "      13,000",
           "U_NAME": "16 kg상자"
@@ -392,7 +392,7 @@
           "J_SAME_P": "       9,427",
           "J_SAME_R": "         122.5",
           "J_SAME_MARK_P": "14,914",
-          "ROWNO": 6,
+          "ROWNO": 5,
           "FLUC": "       1,143",
           "AV_P": "      11,548",
           "U_NAME": "16 kg상자"
