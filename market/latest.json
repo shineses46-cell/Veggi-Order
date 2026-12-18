@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T22:17:14.417Z",
+  "collectedAt": "2026-12-18T23:17:13.519Z",
   "date": "20261219",
   "items": {
     "lettuce-green": {
@@ -242,7 +242,7 @@
           "J_SAME_P": "       2,036",
           "J_SAME_R": "         100.0",
           "J_SAME_MARK_P": null,
-          "ROWNO": 6,
+          "ROWNO": 5,
           "FLUC": "           0",
           "AV_P": "       2,036",
           "U_NAME": "6 개"
@@ -290,7 +290,7 @@
           "J_SAME_P": "      12,825",
           "J_SAME_R": "         111.0",
           "J_SAME_MARK_P": "10,690",
-          "ROWNO": 5,
+          "ROWNO": 6,
           "FLUC": "      -1,030",
           "AV_P": "      14,231",
           "U_NAME": "12 개"
@@ -344,7 +344,7 @@
           "J_SAME_P": "       6,201",
           "J_SAME_R": "         139.6",
           "J_SAME_MARK_P": "15,524",
-          "ROWNO": 6,
+          "ROWNO": 5,
           "FLUC": "       1,573",
           "AV_P": "       8,657",
           "U_NAME": "8 kg상자"
@@ -392,7 +392,7 @@
           "J_SAME_P": "      11,470",
           "J_SAME_R": "          99.9",
           "J_SAME_MARK_P": null,
-          "ROWNO": 5,
+          "ROWNO": 6,
           "FLUC": "           0",
           "AV_P": "      11,456",
           "U_NAME": "16 kg상자"
