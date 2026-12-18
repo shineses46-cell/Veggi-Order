@@ -1,12 +1,6 @@
 [
   {
     "date": "20261017",
-    "checkedAt": "2026-10-17T04:17:20.846Z",
-    "itemsWithRows": 8,
-    "itemCount": 8
-  },
-  {
-    "date": "20261017",
     "checkedAt": "2026-10-17T05:17:21.118Z",
     "itemsWithRows": 8,
     "itemCount": 8
@@ -8996,6 +8990,12 @@
   {
     "date": "20261219",
     "checkedAt": "2026-12-18T20:17:15.812Z",
+    "itemsWithRows": 8,
+    "itemCount": 8
+  },
+  {
+    "date": "20261219",
+    "checkedAt": "2026-12-18T21:17:15.260Z",
     "itemsWithRows": 8,
     "itemCount": 8
   }
