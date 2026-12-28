@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-28T21:17:40.278Z",
+  "collectedAt": "2026-12-28T22:17:38.151Z",
   "date": "20261229",
   "items": {
     "lettuce-green": {
@@ -242,7 +242,7 @@
           "J_SAME_P": "       2,036",
           "J_SAME_R": "         100.0",
           "J_SAME_MARK_P": null,
-          "ROWNO": 5,
+          "ROWNO": 6,
           "FLUC": "           0",
           "AV_P": "       2,036",
           "U_NAME": "6 개"
@@ -290,7 +290,7 @@
           "J_SAME_P": "      17,495",
           "J_SAME_R": "         129.4",
           "J_SAME_MARK_P": "11,022",
-          "ROWNO": 6,
+          "ROWNO": 5,
           "FLUC": "       4,842",
           "AV_P": "      22,646",
           "U_NAME": "12 개"
@@ -328,7 +328,7 @@
           "J_SAME_P": "       7,794",
           "J_SAME_R": "         134.3",
           "J_SAME_MARK_P": "16,745",
-          "ROWNO": 3,
+          "ROWNO": 4,
           "FLUC": "       2,887",
           "AV_P": "      10,466",
           "U_NAME": "8 kg상자"
@@ -344,7 +344,7 @@
           "J_SAME_P": "       6,437",
           "J_SAME_R": "         104.7",
           "J_SAME_MARK_P": "14,649",
-          "ROWNO": 5,
+          "ROWNO": 6,
           "FLUC": "         271",
           "AV_P": "       6,742",
           "U_NAME": "8 kg상자"
@@ -376,7 +376,7 @@
           "J_SAME_P": "      12,937",
           "J_SAME_R": "         115.7",
           "J_SAME_MARK_P": "19,585",
-          "ROWNO": 4,
+          "ROWNO": 3,
           "FLUC": "       2,497",
           "AV_P": "      14,971",
           "U_NAME": "16 kg상자"
@@ -392,7 +392,7 @@
           "J_SAME_P": "      11,466",
           "J_SAME_R": "         122.5",
           "J_SAME_MARK_P": "13,585",
-          "ROWNO": 6,
+          "ROWNO": 5,
           "FLUC": "       3,650",
           "AV_P": "      14,051",
           "U_NAME": "16 kg상자"
